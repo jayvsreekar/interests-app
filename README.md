@@ -98,3 +98,7 @@ The code is in `app/src/main/java/app/interests`:
 | `Classifier.kt` | Sends the request to OpenRouter |
 | `Store.kt` | Keeps the links, the categories and the settings |
 | `MainActivity.kt` | Shows the app screen |
+
+## License
+
+This project uses the [MIT License](LICENSE).
